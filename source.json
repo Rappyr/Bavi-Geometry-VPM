@@ -6,7 +6,7 @@
         "name": "Bird",
         "url": "https://github.com/Rappyr"
     },
-    "description": "Unity editor tools for VRChat avatars: copy blendshapes from a body onto clothing, transfer bone weights, and edit meshes in the Scene view.",
+    "description": "Copy your VRChat avatar's blendshapes and bone weights onto its outfits, and fix clipping, inside Unity.",
     "infoLink": {
         "url": "https://rappyr.github.io/Bavi-Geometry-Tools/",
         "text": "Documentation"
