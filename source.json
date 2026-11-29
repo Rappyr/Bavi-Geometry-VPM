@@ -13,7 +13,8 @@
     },
     "bannerUrl": "banner.png",
     "githubRepos": [
-        "Rappyr/Bavi-Geometry-Tools"
+        "Rappyr/Bavi-Geometry-Tools",
+        "Rappyr/Bavi-Shape-Sliders"
     ],
     "packages": []
 }
