@@ -15,8 +15,9 @@ https://rappyr.github.io/Bavi-Geometry-VPM/index.json
 | Package | Repository |
 |---|---|
 | Bavi-Geometry Tools (`com.bavi.geometry`) | https://github.com/Rappyr/Bavi-Geometry-Tools |
+| Bavi Shape Sliders (`com.bavi.shapesliders`) | https://github.com/Rappyr/Bavi-Shape-Sliders |
 
-This listing has Bavi-Geometry Tools only. Bavi Motion Patcher, an unrelated tool for animations, has its own listing:
+Bavi Scene Backup and Bavi Motion Patcher, utilities apart from the geometry tools, are in the Bavi Utilities listing:
 https://rappyr.github.io/Bavi-VPM/
 
 ## Maintaining
